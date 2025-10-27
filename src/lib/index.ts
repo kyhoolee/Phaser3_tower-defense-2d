@@ -1,4 +1,4 @@
-export { AnimatedTiles } from './animatedTiles';
-export { AutoRemoveList } from './autoRemoveList';
-export { Loader } from './loader';
-export { Utils, CollisionGroup, LayerDepth } from './utils';
+export { AnimatedTiles } from './AnimatedTiles';
+export { AutoRemoveList } from './AutoRemoveList';
+export { Loader } from './Loader';
+export { Utils, CollisionGroup, LayerDepth } from './Utils';

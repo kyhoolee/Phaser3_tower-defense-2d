@@ -1,2 +1,2 @@
-export { Larvae} from './larvae';
-export { Scorpion} from './scorpion';
+export { Larvae } from './Larvae';
+export { Scorpion } from './Scorpion';

@@ -1,5 +1,5 @@
 import { AbstractEnemy } from '../objects/Enemy';
-import { Scorpion, Larvae } from '../objects/enemies';
+import { Scorpion, Larvae } from '../objects/Enemies';
 import { AbstractProjectile, IProjectile } from '../objects/Projectile';
 import { CrossbowIcon, CatapultIcon } from '../objects/icons';
 import { Loader, AutoRemoveList, LayerDepth, Utils } from '../lib';
@@ -56,10 +56,11 @@ export default class GameScene extends Phaser.Scene {
     }
 
     public create () {
-        this.world = Utils.renderMap(this);
+        const world = Utils.renderMap(this);
+        this.world = world;
 
         this.mapdata = this.cache.json.get('mapdata');
-        this.matter.world.setBounds(0, 0, this.world.widthInPixels, this.world.heightInPixels);
+        this.matter.world.setBounds(0, 0, world.widthInPixels, world.heightInPixels);
 
         this.spawn = new Phaser.Math.Vector2(this.mapdata.spawn.x, this.mapdata.spawn.y);
         this.goal = new Phaser.Math.Vector2(this.mapdata.goal.x, this.mapdata.goal.y);
